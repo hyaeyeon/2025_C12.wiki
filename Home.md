@@ -5,5 +5,5 @@
 
 ## 진행사항
 
-2주차 - [2진법 <-> 10진법 변환](https://github.com/hyaeyeon/2025_C12/wiki/2%EC%A7%84%EB%B2%95--%E2%80%90--10%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98)
+3주차 - [2진법 <-> 10진법 변환](https://github.com/hyaeyeon/2025_C12/wiki/2%EC%A7%84%EB%B2%95--%E2%80%90--10%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98)
      [2진법 <-> 16진법 변환](https://github.com/hyaeyeon/2025_C12/wiki/2%EC%A7%84%EB%B2%95--%E2%80%90--16%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98)
