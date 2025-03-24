@@ -5,4 +5,4 @@
 
 ## 진행사항
 
-2주차 - https://github.com/hyaeyeon/2025_C12.wiki.git
+2주차 -[ (https://github.com/hyaeyeon/2025_C12.wiki.git)
