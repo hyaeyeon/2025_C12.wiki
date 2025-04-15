@@ -7,6 +7,4 @@
 
 2주차 과제 [2진법 → 10진법 변환, 2진법 → 16진법 변환](https://github.com/hyaeyeon/2025_C12/wiki/2%EC%A7%84%EB%B2%95--%E2%86%92--10%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98,-2%EC%A7%84%EB%B2%95-%E2%86%92-16%EC%A7%84%EB%B2%95-%EB%B3%80%ED%99%98)
 
-3주차 과제 [제목정하기](https://github.com/hyaeyeon/2025_C12/wiki/3%EC%A3%BC%EC%B0%A8%EA%B3%BC%EC%A0%9C)
-
 5주차 과제 [인터프리터와 컴파일러, 사용자 정의 함수 만들기](https://github.com/hyaeyeon/2025_C12/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
