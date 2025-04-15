@@ -9,4 +9,4 @@
 
 5주차 과제 [인터프리터와 컴파일러, 사용자 정의 함수 만들기](https://github.com/hyaeyeon/2025_C12/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
 
-6주차 과제 [포인터 혹은 함수와 관련된 코딩 10개 만들기 설명]
+6주차 과제 [포인터 혹은 함수와 관련된 코딩 10개 만들기 설명](https://github.com/hyaeyeon/2025_C12/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
