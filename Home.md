@@ -11,4 +11,4 @@
 
 6주차 과제 [포인터 혹은 함수와 관련된 코딩 10개 만들기 설명](https://github.com/hyaeyeon/2025_C12/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
 
-12주차 과제 [포인트 형식을 사용해서 두 직선, 두 직선의 교점 좌표를 출력하는 코드 짜기]
+12주차 과제 [포인트 형식을 사용해서 두 직선의 교점 좌표를 출력하는 코드 짜기](https://github.com/hyaeyeon/2025_C12/wiki/12%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)
